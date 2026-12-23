@@ -10,7 +10,7 @@ debug: false
 #   article_count: 每个站点最多抓取的文章数量
 spider_settings:
   enable: true
-  json_url: "https://blog.liushen.fun/friend.json"
+  json_url: "https://blog.tjqaq.com/friend.json"
   article_count: 5
 
 # 代理配置
@@ -77,13 +77,13 @@ email_push:
 #   github_username/github_repo 仅在无法从 GITHUB_REPOSITORY / FCL_REPO 解析仓库时兜底；
 #   GitHub Actions 会自动提供 GITHUB_REPOSITORY，fork 后通常无需修改这两项。
 rss_subscribe:
-  enable: true
+  enable: false
   github_username: willow-god
   github_repo: Friend-Circle-Lite
-  your_blog_url: https://blog.liushen.fun/
+  your_blog_url: https://blog.tjqaq.com/
   email_template: "./templates/article_notify.html"
   website_info:
-    title: "清羽飞扬"
+    title: "夜空星光"
 
 # SMTP 配置
 # 说明：用于上方邮件相关功能。如果不使用邮件功能，可关闭 email_push 和 rss_subscribe。
